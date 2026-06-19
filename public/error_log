@@ -1,0 +1,1 @@
+[05-Feb-2026 07:50:10 UTC] PHP Fatal error:  Cannot use App\Models\category as category because the name is already in use in /home/tokabeid/participant.arr_bckend/app/Http/Controllers/Admin/DashboardController.php on line 9
